@@ -2,10 +2,59 @@
 #
 # gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
 
-## Build generated
-build/
+## macOS & Xcode
+.DS_Store
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
 DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+
+
+## Build & Swift Package Manager
+build/
+.build/
+Packages/
+Package.pins
+Package.resolved
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/contents.xcworkspacedata
+!/Package.swift
+
+
+## Secrets & Signing
+*.p12
+*.mobileprovision
+*.cer
+.env
+.env.*
+
+
+## Dependency Managers (if used)
+Pods/
+Carthage/Build/
+*.xcworkspace
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/
+
+
+## Additional
+swiftlint.json
+
+
+## Build generated
 node_modules/
+
 
 ## Various settings
 *.pbxuser
@@ -16,39 +65,18 @@ node_modules/
 !default.mode2v3
 *.perspectivev3
 !default.perspectivev3
-xcuserdata/
 .idea/
 
-## Other
-*.moved-aside
-*.xccheckout
-*.xcscmblueprint
 
-## Obj-C/Swift specific
-*.hmap
-*.ipa
-*.dSYM.zip
-*.dSYM
+## Claude Code
+**/.claude/settings.local.json
+**/.claude/CLAUDE.local.md
+**/.claude/*.log
+**/.claude/worktrees/
+**/.claude/*.local.*
 
-## Playgrounds
-timeline.xctimeline
-playground.xcworkspace
 
-# Swift Package Manager
-#
-# Add this line if you want to avoid checking in source code from Swift Package Manager dependencies.
-Packages/
-Package.pins
-Package.resolved
-.build/
-
-# CocoaPods
-Pods
-*.xcworkspace
-*.xcworkspace/xcuserdata/
-*.xcworkspace/xcshareddata/
-
-# fastlane
+## Fastlane (if used)
 #
 # It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the
 # screenshots whenever they are needed.
@@ -59,8 +87,4 @@ fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
 reports/
-
-## Additional
-swiftlint.json
-
 # html/
